@@ -1,5 +1,4 @@
 # NinajTrader-Sequential-SMT-SSMT
-# SSMT – Multi-Cycle SMT Divergence
 
 ## Overview
 
