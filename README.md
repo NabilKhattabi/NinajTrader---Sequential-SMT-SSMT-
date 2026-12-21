@@ -1,4 +1,4 @@
-# NinajTrader-Sequential-SMT-SSMT
+# Ninjatrader-Sequential-SMT-SSMT
 
 ## Overview
 
